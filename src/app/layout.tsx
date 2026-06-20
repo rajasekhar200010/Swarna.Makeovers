@@ -61,7 +61,7 @@ const businessSchema = {
   },
   sameAs: [
     "https://instagram.com/luxaura.makeup",
-    "https://wa.me/919876543210"
+    "https://wa.me/919618563638"
   ],
   aggregateRating: {
     "@type": "AggregateRating",

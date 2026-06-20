@@ -34,7 +34,7 @@ export async function POST(request: Request) {
       success: true,
       message: "Booking inquiry submitted.",
       emailSummary,
-      whatsappUrl: `https://wa.me/919876543210?text=${waText}`
+      whatsappUrl: `https://wa.me/919618563638?text=${waText}`
     });
   } catch {
     return NextResponse.json(

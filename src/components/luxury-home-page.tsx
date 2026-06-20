@@ -197,7 +197,7 @@ export function LuxuryHomePage() {
   const { theme, setTheme } = useTheme();
 
   const waLink = useMemo(
-    () => "https://wa.me/919876543210?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment",
+    () => "https://wa.me/919618563638?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment",
     []
   );
 
